@@ -118,6 +118,8 @@ public class Main {
         return 2;
     }
 
+    //denne sætning er ligegyldig
+
     private static void announceResult(int result, char ai, char human) {
         if (result == 1) {
             System.out.println("AI (" + ai + ") vinder!");
